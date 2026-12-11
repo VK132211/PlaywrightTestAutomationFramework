@@ -1,0 +1,19 @@
+{
+  "environments": {
+    "QA": {
+      "url": "https://automationpractice.techwithjatin.com/",
+      "apiUrl": "https://jsonplaceholder.typicode.com/",
+      "maxNumberOfAttempts": 3
+    },
+    "DEV": {
+      "url": "https://automationpractice.techwithjatin.com/",
+      "apiUrl": "https://jsonplaceholder.typicode.com/",
+      "maxNumberOfAttempts": 2
+    },
+    "UAT": {
+      "url": "https://automationpractice.techwithjatin.com/",
+      "apiUrl": "https://jsonplaceholder.typicode.com/",
+      "maxNumberOfAttempts": 1
+    }
+  }
+}
